@@ -1,0 +1,13 @@
+body {
+  background-color: rgb(176, 174, 174);
+  font-family: 'Arial', sans-serif;
+  font-size: small;
+}
+.btn-white-black {
+  background-color: white !important;
+  color: black !important;
+  border: 1px solid black;
+}
+h1,h2{
+    text-align: center;
+}
